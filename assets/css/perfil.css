@@ -1,0 +1,242 @@
+/* Layout geral */
+/* metas.css - estilos separados para a página de Metas */
+
+/* Variáveis de cores (fácil manutenção) */
+.navbar{
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+}
+
+:root{
+    --azul: #052f5f;
+    --verde: #00b37e;
+    --cinza-escuro: #1c1c1e;
+    --cinza-medio: #3a3a3c;
+    --gradiente: linear-gradient(135deg, #052f5f, #00b37e);
+    --branco: #ffffff;
+    --dourado: #ffd644;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    margin: 0;
+    background: var(--cinza-escuro);
+    color: var(--branco);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: var(--gradiente);
+}
+
+header .logo{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    }
+
+.text-neon{
+    color: #fff;
+    text-shadow:
+    0 0 5px #3f9e81,
+    0 0 10px #3f9e81,
+    0 0 20px #3f9e81,
+    0 0 40px #3f9e81;
+}
+
+header .perfil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .perfil img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #00b37e;
+}
+
+
+.perfil-container {
+  display: flex;
+  height: 100vh;
+  background: #f4f6f9;
+}
+
+/* ==========================================
+   SIDEBAR (COLUNA ESQUERDA)
+========================================== */
+.sidebar {
+  width: 260px;
+  padding: 30px 20px;
+  color: white;
+  background: linear-gradient(135deg, #052f5f, #00b37e);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.menu li img {
+  width: 22px;
+  opacity: 0.9;
+}
+
+.menu li:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.menu li.active {
+  background: rgba(255,255,255,0.25);
+  font-weight: bold;
+}
+
+/* ==========================================
+   ÁREA PRINCIPAL
+========================================== */
+.content {
+  flex: 1;
+  padding: 40px 50px;
+}
+
+.title {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.subtitle-main {
+  margin-top: -5px;
+  margin-bottom: 25px;
+  color: #666;
+}
+
+/* CARD PRINCIPAL DO USUÁRIO */
+.user-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+}
+
+.user-initials {
+  width: 65px;
+  height: 65px;
+  background: #6f42c1;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.user-details h3 {
+  margin-bottom: 3px;
+}
+
+.muted {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.info-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+}
+
+.info-line img {
+  width: 20px;
+}
+
+/* STATUS CARDS */
+.status-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.status-card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.status-card img {
+  width: 28px;
+  margin-bottom: 8px;
+}
+
+/* AÇÕES RÁPIDAS */
+.quick-actions {
+  padding: 25px !important;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.btn-edit {
+  background: #0050ff;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-edit:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #d3d3d3;
+  border-radius: 10px;
+  padding: 10px 25px;
+}
+
+.btn-outline:hover {
+  background: #f5f5f5;
+}

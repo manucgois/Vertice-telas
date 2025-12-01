@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="../css/metas.css">
+  <title>Metas Financeiras | Vértice</title>
+
+  <!-- Bootstrap (opcional, preserve se já usar em todo o projeto) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS local -->
+  
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-lg">
+  <div class="container-fluid">
+
+    <div class="logo text-neon fw-bold">VÉRTICE</div>
+    <img src="../../favicon.ico" alt="logo" title="Logo Vértice" />
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="../../index.html">Dashboard</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./receitas.html">Receitas</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./gastos.html">Gastos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./metas.html">Metas</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./perfil.html">Perfil</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./resumo.html">Resumo Financeiro</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./config.html">Configurações</a>
+        </li>
+
+      </ul>
+
+      <!-- PERFIL À DIREITA -->
+      <div class="perfil d-flex align-items-center ms-auto">
+        <span class="me-2">Olá, usuário!</span>
+        <img src="../images/fotoperfil.png" 
+             alt="perfil" 
+             title="Foto de Perfil" 
+             style="width: 40px; height: 40px; border-radius: 50%;" />
+      </div>
+
+    </div>
+  </div>
+  </nav>
+
+  <main class="page-root">
+
+    <div class="container metas-container">
+
+      <h1 class="page-title">Metas Financeiras</h1>
+
+      <!-- META ATUAL -->
+      <section class="meta-box shadow-sm">
+        <h2 class="meta-title">Meta Atual: Juntar R$ 10.000</h2>
+
+        <div class="meta-info">
+          <p><strong>Progresso:</strong> <span class="muted">40% concluído</span></p>
+          <p><strong>Total acumulado:</strong> <span class="muted">R$ 4.000</span></p>
+          <p><strong>Restante:</strong> <span class="muted">R$ 6.000</span></p>
+        </div>
+
+        <div class="progress-bar-bg" aria-hidden="true">
+          <div class="progress-bar" style="width:40%"></div>
+        </div>
+      </section>
+
+      <!-- AÇÕES -->
+      <section class="actions">
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-between"></div>
+      </section>
+
+      <!-- SUGESTÕES -->
+      <aside class="sugestoes shadow-sm">
+        <h3>Sugestões de novas metas</h3>
+
+        <div class="row g-4 justify-content-center">
+          
+        <!-- CARD RESERVA DE EMERGÊNCIA -->
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Reserva de Emergência</h5>
+              <p class="card-text">Junte de R$2.000,00 a R$5.000,00 para reserva de emergência.</p>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+
+          <!-- CARD PARA VIAGEM -->
+
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Junte para Viajar</h5>
+              <p class="card-text">Junte de R$3.000,00 a R$8.000,00 para fazer uma viagem.</p>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+
+          
+          <!-- CARD PARA INVESTIR MENSALMENTE -->
+
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Invista Mensalmente</h5>
+              <p class="card-text">Guarde R$300,00 todo mês.</p><br><br>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+
+          <!-- CARD PARA OUTRAS METAS TROCAR CELULAR -->
+
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Outras Metas</h5>
+              <p class="card-text">Economizar para trocar de celular (ou outra coisa).</p><br>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+
+          <!-- CARD PARA OUTRAS METAS QUITAR DÍVIDA -->
+
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Outras Metas</h5>
+              <p class="card-text">Junte dinheiro para quitar uma dívida específica.</p>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+          
+          <!-- CARD PARA OUTRAS METAS 3 APOSENTADORIA -->
+
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Outras Metas</h5>
+              <p class="card-text">Junte dinheiro para construir fundos para aposentadoria.</p>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+
+          <!-- CARD PARA CRIAR PRÓPRIA META -->
+
+          <div class="card" style="width: 18rem;">
+            <div class="card-body">
+              <h5 class="card-title">Outras Metas</h5>
+              <p class="card-text">Crie sua própria meta.</p><br>
+              <a href="#" class="btn btn-primary">Criar nova meta</a>
+            </div>
+          </div>
+      </div>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Bootstrap JS bundle (opcional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+/* metas.css - estilos separados para a página de Metas */
+
+/* Variáveis de cores (fácil manutenção) */
+.navbar{
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+}
+
+:root{
+    --azul: #052f5f;
+    --verde: #00b37e;
+    --cinza-escuro: #1c1c1e;
+    --cinza-medio: #3a3a3c;
+    --gradiente: linear-gradient(135deg, #052f5f, #00b37e);
+    --branco: #ffffff;
+    --dourado: #ffd644;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    margin: 0;
+    background: var(--cinza-escuro);
+    color: var(--branco);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: var(--gradiente);
+}
+
+header .logo{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    }
+
+.text-neon{
+    color: #fff;
+    text-shadow:
+    0 0 5px #3f9e81,
+    0 0 10px #3f9e81,
+    0 0 20px #3f9e81,
+    0 0 40px #3f9e81;
+}
+
+header .perfil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .perfil img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #00b37e;
+}
+
+:root{
+  --azul:#052f5f;
+  --verde:#00b37e;
+  --branco:#ffffff;
+  --cinza-claro:#f6f7fb;
+  --card-bg: #ffffff;
+  --muted: #475569;
+  --container-max: 760px;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(2,6,23,0.16);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Página inteira com o gradiente (mesmo padrão das outras páginas) */
+.page-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--azul), var(--verde));
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Caixa central */
+.metas-container {
+  width: 100%;
+  max-width: var(--container-max);
+  background: #2c2c2e;
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  color: #0b1220;
+}
+
+/* Título */
+.page-title {
+  text-align: center;
+  color: #fff;
+  font-size: 1.6rem;
+  margin: 0 0 18px;
+  letter-spacing: 0.6px;
+  font-weight: 700;
+}
+
+/* Meta box */
+.meta-box {
+  background: #4f4f53;
+  padding: 18px;
+  border-left: 6px solid #28a745;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.meta-title {
+  margin: 0 0 10px;
+  font-size: 1.125rem;
+  color: #fff;
+  font-weight: 700;
+}
+
+.meta-info p {
+  margin: 6px 0;
+  color: #fff;
+  font-size: 0.97rem;
+}
+
+/* Barra de progresso */
+.progress-bar-bg {
+  width: 100%;
+  background: #e6e9ef;
+  height: 18px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #34d399, #10b981); /* verde */
+  transition: width 0.6s cubic-bezier(.2,.8,.2,1);
+}
+
+/* Sugestões */
+.sugestoes {
+  background: #2c2c2e;
+  padding: 16px;
+  border-radius: 10px;
+  color: #0b1220;
+}
+
+.sugestoes h3 {
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 1.7rem;
+  text-align: center;
+}
+
+.sugestoes ul {
+  padding-left: 18px;
+  margin: 8px 0 0 0;
+  color: var(--muted);
+}
+
+.sugestoes li {
+  margin: 6px 0;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+  .metas-container {
+    padding: 18px;
+  }
+  .page-title {
+    font-size: 1.25rem;
+  }
+  .meta-title { font-size: 1rem; }
+  .btn-create, .btn-suggestions { width: 100%; }
+  .actions .d-grid { gap: 10px; }
+}
+
+.card{
+    color: #fff;
+    background: #4f4f53!important;
+    padding: 18px;
+    border-left: 6px solid #28a745;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    height: 100%;
+}
+.btn-primary{
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+    color: var(--branco);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+  opacity: 0.95;
+}

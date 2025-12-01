@@ -1,0 +1,132 @@
+.navbar{
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+}
+
+:root{
+    --azul: #052f5f;
+    --verde: #00b37e;
+    --cinza-escuro: #1c1c1e;
+    --cinza-medio: #3a3a3c;
+    --gradiente: linear-gradient(135deg, #052f5f, #00b37e);
+    --branco: #ffffff;
+    --dourado: #ffd644;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    margin: 0;
+    background: var(--cinza-escuro);
+    color: var(--branco);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: var(--gradiente);
+}
+
+header .logo{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    }
+
+.text-neon{
+    color: #fff;
+    text-shadow:
+    0 0 5px #3f9e81,
+    0 0 10px #3f9e81,
+    0 0 20px #3f9e81,
+    0 0 40px #3f9e81;
+}
+
+header .perfil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .perfil img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #00b37e;
+}
+
+.card-icon{
+    font-size: 2rem;
+    opacity: 0.7;
+}
+
+.transaction-item{
+    border-left: 4px solid #00b37e;
+    padding-left: 10px;
+}
+
+.transaction-item.expense{
+    border-color: #d9534f;
+}
+
+.grafico-container {
+    width: 100%;
+    max-width: 640px;
+    padding: 18px;
+    background: #ffffff;
+    color: #111;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+
+}
+
+.grafico-titulo {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.barra {
+    margin-bottom: 14px;
+}
+
+.barra label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.barra-externa {
+    width: 100%;
+    height: 22px;
+    background: #eef2f6;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.barra-interna {
+    height: 100%;
+    border-radius: 12px;
+    transition: width 0.6s cubic-bezier(.2,.8,.2,1);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 8px;
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+  /* cores */
+.receitas { background: linear-gradient(90deg, #04b37a, #00d39a); }
+.gastos   { background: linear-gradient(90deg, #ff6b6b, #ff3b3b); }
+.saldo    { background: linear-gradient(90deg, #1f6feb, #3aa0ff); }
+.meta     { background: linear-gradient(90deg, #ffd644, #ffb84d); color: #333; justify-content: flex-start; padding-left: 10px; }
+
+  /* rótulo percentual à direita (fora da barra) em telas pequenas */
+  @media (max-width:420px) {
+    .barra label { flex-direction: column; align-items: flex-start; gap: 6px; }
+  }

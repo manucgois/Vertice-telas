@@ -1,0 +1,86 @@
+.navbar{
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+}
+
+:root{
+    --azul: #052f5f;
+    --verde: #00b37e;
+    --cinza-escuro: #1c1c1e;
+    --cinza-medio: #3a3a3c;
+    --gradiente: linear-gradient(135deg, #052f5f, #00b37e);
+    --branco: #ffffff;
+    --dourado: #ffd644;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    margin: 0;
+    background: var(--cinza-escuro);
+    color: var(--branco);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: var(--gradiente);
+}
+
+header .logo{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    }
+
+.text-neon{
+    color: #fff;
+    text-shadow:
+    0 0 5px #3f9e81,
+    0 0 10px #3f9e81,
+    0 0 20px #3f9e81,
+    0 0 40px #3f9e81;
+}
+
+header .perfil{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .perfil img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #00b37e;
+}
+
+body {
+    background: #1c1c1e;
+    color: #fff;
+}
+
+.card {
+    background: #2c2c2e;
+    border: none;
+    color: #fff;
+}
+
+.btn-vertice {
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+    color: white;
+    border: none;
+}
+.btn-vertice:hover {
+    opacity: 0.9;
+}
+
+label {
+    font-weight: 600;
+}
+
+input, select, textarea {
+    background: #3a3a3c !important;
+    color: #fff !important;
+    border: none !important;
+}

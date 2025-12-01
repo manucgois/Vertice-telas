@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <!-- CHAMANDO O BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<title>Vértice</title>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark shadow-lg">
+  <div class="container-fluid">
+
+    <div class="logo text-neon fw-bold">VÉRTICE</div>
+    <img src="./favicon.ico" alt="logo" title="Logo Vértice" />
+
+    <button 
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"  
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/inicial.html">Dashboard</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/receitas.html">Receitas</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/gastos.html">Gastos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/metas.html">Metas</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/perfil.html">Perfil</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/resumo.html">Resumo Financeiro</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./assets/pages/config.html">Configurações</a>
+        </li>
+
+      </ul>
+
+      <!-- PERFIL À DIREITA -->
+      <div class="perfil d-flex align-items-center ms-auto">
+        <span class="me-2">Olá, usuário!</span>
+        <img src="./assets/images/fotoperfil.png" 
+             alt="perfil" 
+             title="Foto de Perfil" 
+             style="width: 40px; height: 40px; border-radius: 50%;" />
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+    <section class="hero">
+        <h1>Transforme seus dados financeiros em conquistas.</h1>
+        <p>Acompanhe seus gastos, receitas, metas e objetivos em um só lugar. Simples, inteligente e totalmente visual.</p>
+        <div class="btn-container">
+        <a href="./assets/pages/cadastro.html" button cutton class="btn-success">Cadastre-se</a>
+        <a href="./assets/pages/login.html" button class="btn-light">Login</a>
+        </div>
+    </section>
+
+<main class="container my-1">
+      <h2 class="text-light text-center my-5">O que você pode fazer no Vértice?</h2>
+
+      <div class="cards-container">
+
+          <div class="card" style="width: 18rem;">
+            <img src="./assets/images/controle_gastos.png" class="card-img-top" alt="Fazendo conta dos gastos" title="Fazendo conta dos gastos">
+            <div class="card-body">
+              <h5 class="card-title">Controle de Gastos</h5>
+              <p class="card-text">Acompanhe despesas por categoria e identifique hábitos.</p>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem;">
+            <img src="./assets/images/receitas.jpg" class="card-img-top" alt="Contando dinheiro" title="Contando dinheiro">
+            <div class="card-body">
+              <h5 class="card-title">Receitas</h5>
+              <p class="card-text">Registre entradas e visualize seu saldo real.</p>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem;">
+            <img src="./assets/images/graficos.jpg" class="card-img-top" alt="Gráfico" title="Gráfico">
+            <div class="card-body">
+              <h5 class="card-title">Visão Geral</h5>
+              <p class="card-text">Gráficos, tendências e alertas inteligentes.</p>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem;">
+            <img src="./assets/images/metas.jpg" class="card-img-top" alt="Metas" title="Metas">
+            <div class="card-body">
+              <h5 class="card-title">Metas</h5>
+              <p class="card-text">Crie metas e acompanhe sua evolução.</p>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem;">
+            <img src="./assets/images/cofrinho.jpg" class="card-img-top" alt="Cofrinho" title="Cofrinho">
+            <div class="card-body">
+              <h5 class="card-title">Cofrinho</h5>
+              <p class="card-text">Economize para objetivos com contribuições automáticas.</p>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem;">
+            <img src="./assets/images/relatorio.jpg" class="card-img-top" alt="Relatório" title="Relatório">
+            <div class="card-body">
+              <h5 class="card-title">Relatórios</h5>
+              <p class="card-text">Visualize dados completos e exporte relatórios.</p>
+            </div>
+          </div>
+      </div>
+
+</main>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"
+    ></script>
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"
+    ></script>
+
+        <footer class="rodape">
+      <p>&copy; 2025 todos os direitos reservados. <br>Vértice - Transforme seus dados financeiros em conquistas.</p>
+    </footer>
+</body>
+</html>

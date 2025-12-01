@@ -1,0 +1,22 @@
+.left-side {
+    background: linear-gradient(135deg, #052f5f, #00b37e);
+}
+
+.left-side {
+  background: linear-gradient(135deg, #052f5f, #00b37e);
+}
+
+.vertice-title {
+  font-size: 6rem;
+  letter-spacing: 2px;
+  align-self: center;
+}
+
+.logo-img {
+  width: 180px;
+  align-self: center;
+}
+
+.features-list li {
+  margin-bottom: 5px;
+}

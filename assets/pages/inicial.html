@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Vértice</title>
+    <link rel="stylesheet" href="../css/inicial.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark shadow-lg">
+  <div class="container-fluid">
+
+    <div class="logo text-neon fw-bold">VÉRTICE</div>
+    <img src="../../favicon.ico" alt="logo" title="Logo Vértice" />
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./">Dashboard</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./receitas.html">Receitas</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./gastos.html">Gastos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./metas.html">Metas</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./perfil.html">Perfil</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./resumo.html">Resumo Financeiro</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="./config.html">Configurações</a>
+        </li>
+
+      </ul>
+
+      <!-- PERFIL À DIREITA -->
+      <div class="perfil d-flex align-items-center ms-auto">
+        <span class="me-2">Olá, usuário!</span>
+        <img src="../images/fotoperfil.png" 
+             alt="perfil" 
+             title="Foto de Perfil" 
+             style="width: 40px; height: 40px; border-radius: 50%;" />
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+        <!-- CARDS SUPERIORES -->
+        <div class="row g-4">
+
+            <!-- Saldo Atual -->
+            <div class="col-md-3">
+                <div class="card shadow-sm p-3">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="fw-bold">Saldo Atual</h6>
+                        <span class="card-icon">💰</span>
+                    </div>
+                    <h3 class="mt-2 fw-bold">R$ 3.250,00</h3>
+                </div>
+            </div>
+
+            <!-- Receitas -->
+            <div class="col-md-3">
+                <div class="card shadow-sm p-3">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="fw-bold">Receitas no mês</h6>
+                        <span class="card-icon">📈</span>
+                    </div>
+                    <h3 class="mt-2 text-success fw-bold">R$ 5.200,00</h3>
+                </div>
+            </div>
+
+            <!-- Gastos -->
+            <div class="col-md-3">
+                <div class="card shadow-sm p-3">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="fw-bold">Gastos no mês</h6>
+                        <span class="card-icon">📉</span>
+                    </div>
+                    <h3 class="mt-2 text-danger fw-bold">R$ 1.950,00</h3>
+                </div>
+            </div>
+
+            <!-- Meta financeira -->
+            <div class="col-md-3">
+                <div class="card shadow-sm p-3">
+                    <h6 class="fw-bold">Meta Financeira</h6>
+                    <p class="mb-1">R$ 10.000 — Progresso</p>
+
+                    <div class="progress">
+                        <div class="progress-bar bg-success" style="width: 40%;"></div>
+                    </div>
+                    <small class="text-muted">40% concluído</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRÁFICO / PAINEL FINANCEIRO -->
+        <div class="card shadow-sm p-4 mt-4">
+            <h5 class="fw-bold mb-3">Painel Financeiro</h5>
+            <p class="text-muted">Gráfico de receitas e despesas será exibido aqui</p>
+
+            <div class="bg-light rounded p-5 text-center">
+                <div class="d-flex justify-content-center my-6">
+                <div class="grafico-container" style="max-width:640px; width:100%;">
+
+                <div class="grafico-container" role="region" aria-label="Gráfico financeiro">
+                    <div class="grafico-titulo">Resumo Financeiro</div>
+
+                    <div class="barra" aria-hidden="false">
+                        <label><span>Receitas</span><span>R$ 5.200</span></label>
+                        <div class="barra-externa" aria-hidden="true">
+                        <div class="barra-interna receitas" style="width:100%;">100%</div>
+                        </div>
+                    </div>
+
+                    <div class="barra">
+                        <label><span>Gastos</span><span>R$ 1.900</span></label>
+                        <div class="barra-externa">
+                        <div class="barra-interna gastos" style="width:36.54%;">36.54%</div>
+                        </div>
+                    </div>
+
+                    <div class="barra">
+                        <label><span>Saldo atual</span><span>R$ 3.250</span></label>
+                        <div class="barra-externa">
+                        <div class="barra-interna saldo" style="width:62.5%;">62.50%</div>
+                        </div>
+                    </div>
+
+                    <div class="barra">
+                        <label><span>Meta</span><span>R$10.000</span></label>
+                        <div class="barra-externa">
+                        <div class="barra-interna meta" style="width:40%;">40%</div>
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+                </div>
+            </div>
+        </div>
+        <!-- TRANSAÇÕES RECENTES -->
+        <div class="card shadow-sm p-4 mt-4 mb-5">
+            <h5 class="fw-bold mb-3">Últimas transações</h5>
+
+            <div class="transaction-item mb-3">
+                <strong>+ R$ 500,00</strong> — Salário extra  
+                <small class="text-muted d-block">25/11/2025</small>
+            </div>
+
+            <div class="transaction-item expense mb-3">
+                <strong>- R$ 120,00</strong> — Supermercado  
+                <small class="text-muted d-block">24/11/2025</small>
+            </div>
+
+            <div class="transaction-item expense mb-3">
+                <strong>- R$ 45,00</strong> — Transporte  
+                <small class="text-muted d-block">24/11/2025</small>
+            </div>
+
+            <a href="../pages/transacoes.html" class="text-success fw-bold">Ver todas as transações →</a>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    
+</body>
+</html>
